@@ -10,6 +10,13 @@ A Mac dashboard for people who work with AI coding tools. One window shows:
 - **Markets:** stocks, currencies and crypto you follow
 - **Telegram alerts**, if you want them
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshot-dark.png">
+  <img src="screenshot-light.png" alt="Dialhouse overview: Claude and Codex limits, sessions that need you, calendar and weather">
+</picture>
+
+*Sample data. It follows your Mac's light or dark look.*
+
 ## Install
 
 You need a Mac with Apple silicon and macOS 14 or later.
