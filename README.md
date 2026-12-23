@@ -19,13 +19,21 @@ A Mac dashboard for people who work with AI coding tools. One window shows:
 
 ## Install
 
-You need a Mac with Apple silicon and macOS 14 or later.
+1. Download the version for your Mac. To see which one you have, open Apple menu > About This Mac.
 
-1. Download the `.dmg` file from the [latest release](https://github.com/hailq/dialhouse/releases/latest).
+   | Your Mac | Needs | Download |
+   | --- | --- | --- |
+   | **Apple silicon** (the chip is an Apple M1 or newer) | macOS 14 or later | [Dialhouse-0.1.0-arm64.dmg](https://github.com/hailq/dialhouse/releases/download/v0.1.0/Dialhouse-0.1.0-arm64.dmg) |
+   | **Intel** (test version) | macOS 12 or later | [Dialhouse-0.1.0-x64.dmg](https://github.com/hailq/dialhouse/releases/download/v0.1.0/Dialhouse-0.1.0-x64.dmg) |
+
 2. Open it and drag Dialhouse to Applications.
 3. Open Dialhouse from Applications. If you use Claude Code, click **Connect** under "Get started".
 
 Everything except the AI sessions is optional, and you can add it at any time. The app is signed and notarized by Apple.
+
+### Help test the Intel version
+
+It has not been tried on a real Intel Mac or on macOS 12 or 13 yet. If you use it, please [tell me how it went](https://github.com/hailq/dialhouse/issues/new?title=Intel%20test), even if everything worked. Helpful to include: your Mac model, your macOS version, and whether the dashboard, calendar and "Open at Login" work. Reports are public, so please hide project names, calendar events and serial numbers in screenshots.
 
 ## Privacy
 
