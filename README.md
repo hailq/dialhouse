@@ -23,8 +23,8 @@ A Mac dashboard for people who work with AI coding tools. One window shows:
 
    | Your Mac | Needs | Download |
    | --- | --- | --- |
-   | **Apple silicon** (the chip is an Apple M1 or newer) | macOS 14 or later | [Dialhouse-0.1.0-arm64.dmg](https://github.com/hailq/dialhouse/releases/download/v0.1.0/Dialhouse-0.1.0-arm64.dmg) |
-   | **Intel** | macOS 12 or later | [Dialhouse-0.1.0-x64.dmg](https://github.com/hailq/dialhouse/releases/download/v0.1.0/Dialhouse-0.1.0-x64.dmg) |
+   | **Apple silicon** (the chip is an Apple M1 or newer) | macOS 14 or later | [Dialhouse-0.2.0-arm64.dmg](https://github.com/hailq/dialhouse/releases/download/v0.2.0/Dialhouse-0.2.0-arm64.dmg) |
+   | **Intel** | macOS 12 or later | [Dialhouse-0.2.0-x64.dmg](https://github.com/hailq/dialhouse/releases/download/v0.2.0/Dialhouse-0.2.0-x64.dmg) |
 
 2. Open it and drag Dialhouse to Applications.
 3. Open Dialhouse from Applications. If you use Claude Code, click **Connect** under "Get started".
@@ -35,14 +35,15 @@ Everything except the AI sessions is optional, and you can add it at any time. T
 
 There is no account and no Dialhouse server. Your data stays in `~/Library/Application Support/Dialhouse` on your Mac. Dialhouse notes project names, session states, limits and token counts, but never keeps your prompts, replies, code or commands.
 
-It goes online only for what you add, such as weather, website checks, market prices, calendar links and Telegram alerts.
+It goes online for what you add, such as weather, website checks, market prices, calendar links and Telegram alerts. Once a day it also asks GitHub whether there is a new version. You can turn that off with "Update Automatically" in the Dialhouse menu.
 
 Connecting Claude Code adds hooks and a status line to its settings. The settings file is backed up first, and your own hooks and status line keep working.
 
 ## Good to know
 
 - Alerts and website checks run only while your Mac is awake and Dialhouse is open. "Open at Login" is in the Dialhouse menu.
-- There are no automatic updates yet. New versions appear on the [releases page](https://github.com/hailq/dialhouse/releases).
+- Dialhouse updates itself. New versions are downloaded quietly and installed when you quit, or when you click "Restart to update". Only updates signed by the developer are accepted. What changed is on the [releases page](https://github.com/hailq/dialhouse/releases).
+- If you have version 0.1.0, download the new version once yourself. After that, updates are automatic.
 - Something wrong? [Report a problem](https://github.com/hailq/dialhouse/issues/new) with your Mac model and macOS version. Reports are public, so please hide private details in screenshots.
 
 ## Remove it
