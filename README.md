@@ -23,8 +23,8 @@ A Mac dashboard for people who work with AI coding tools. One window shows:
 
    | Your Mac | Needs | Download |
    | --- | --- | --- |
-   | **Apple silicon** (the chip is an Apple M1 or newer) | macOS 14 or later | [Dialhouse-0.2.0-arm64.dmg](https://github.com/hailq/dialhouse/releases/download/v0.2.0/Dialhouse-0.2.0-arm64.dmg) |
-   | **Intel** | macOS 12 or later | [Dialhouse-0.2.0-x64.dmg](https://github.com/hailq/dialhouse/releases/download/v0.2.0/Dialhouse-0.2.0-x64.dmg) |
+   | **Apple silicon** (the chip is an Apple M1 or newer) | macOS 14 or later | [Dialhouse-0.3.0-arm64.dmg](https://github.com/hailq/dialhouse/releases/download/v0.3.0/Dialhouse-0.3.0-arm64.dmg) |
+   | **Intel** | macOS 12 or later | [Dialhouse-0.3.0-x64.dmg](https://github.com/hailq/dialhouse/releases/download/v0.3.0/Dialhouse-0.3.0-x64.dmg) |
 
 2. Open it and drag Dialhouse to Applications.
 3. Open Dialhouse from Applications. If you use Claude Code, click **Connect** under "Get started".
