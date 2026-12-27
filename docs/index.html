@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dialhouse for Mac</title>
+<meta name="description" content="A Mac dashboard for people who work with Claude Code and Codex. See which sessions need you, how much of your limits is left, and the rest of your day.">
+<link rel="canonical" href="https://dialhouse.hailq.space/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dialhouse for Mac">
+<meta property="og:description" content="See which Claude Code and Codex sessions need you, and how much of your limits is left.">
+<meta property="og:url" content="https://dialhouse.hailq.space/">
+<meta property="og:image" content="https://dialhouse.hailq.space/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="hero">
+  <header class="wrap">
+    <a class="brand" href="#top" id="top"><img src="logo.svg" width="44" height="44" alt="">Dialhouse</a>
+    <nav aria-label="Page">
+      <a href="#shows">What it shows</a><a href="#privacy">Privacy</a><a href="#install">Install</a><a href="#questions">Questions</a>
+    </nav>
+  </header>
+  <div class="wrap first">
+    <div class="words">
+      <h1>See which AI session needs you</h1>
+      <p class="lead">Dialhouse is a Mac dashboard for Claude Code and Codex. It shows what is working, what is waiting for you and how much of your limits is left, next to your calendar, websites and markets.</p>
+      <div class="get">
+        <a class="button" href="https://github.com/hailq/dialhouse/releases/download/v0.3.0/Dialhouse-0.3.0-arm64.dmg"><b>Download for Apple silicon</b><span>M1 or newer, macOS 14 or later</span></a>
+        <a class="button plain" href="https://github.com/hailq/dialhouse/releases/download/v0.3.0/Dialhouse-0.3.0-x64.dmg"><b>Download for Intel</b><span>macOS 12 or later</span></a>
+      </div>
+      <p class="small">Free, about 30 MB, no account. Not sure which Mac you have? Open Apple menu &gt; About This Mac.</p>
+    </div>
+    <div class="house">
+      <svg class="roof" viewBox="0 0 1000 400" aria-hidden="true">
+        <path d="M500 34L968 372V400H32V372Z" fill="#f8f1e0" stroke="#f8f1e0" stroke-width="56" stroke-linejoin="round"/>
+        <g fill="none" stroke-width="40" stroke-linecap="round">
+          <path d="M409.1 332A105 105 0 1 1 590.9 332" stroke="#d9d1b8"/>
+          <path d="M409.1 332A105 105 0 0 1 548.3 186.3" stroke="#ef8a2f"/>
+        </g>
+        <path d="M500 279.500L528 226" stroke="#0f3b3e" stroke-width="24" stroke-linecap="round"/><circle cx="500" cy="279.500" r="26" fill="#0f3b3e"/>
+      </svg>
+      <div class="front"><img src="overview-light.webp" width="2880" height="1880" alt="The Dialhouse overview with sample data: four limit gauges, three items that need you, two working sessions, tokens, calendar and weather"></div>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+<section class="wrap dial" aria-labelledby="dial-title">
+  <div>
+    <h2 id="dial-title">Will your limit last until the reset?</h2>
+    <p>The colored arc is how much of the limit you have used. The small mark is how much of the time has passed. While the arc stays behind the mark, you are fine.</p>
+    <p>Try it with a 5-hour window:</p>
+    <label for="used"><span>Used</span><output id="used-out" for="used">42%</output></label>
+    <input id="used" type="range" min="0" max="100" value="42">
+    <label for="time"><span>Time passed</span><output id="time-out" for="time">2h 36m</output></label>
+    <input id="time" type="range" min="0" max="300" step="3" value="156">
+  </div>
+  <figure>
+    <svg viewBox="0 0 400 300" role="img" aria-labelledby="dial-say">
+      <path class="track" d="M61.4 280A160 160 0 1 1 338.6 280" pathLength="100"/>
+      <path class="fill" id="arc" d="M61.4 280A160 160 0 1 1 338.6 280" pathLength="100"/>
+      <g id="mark" transform="rotate(4.800 200 200)"><path class="halo" d="M200 20V60"/><path class="tick" d="M200 20V60"/></g>
+      <text id="big" x="200" y="222">42%</text>
+    </svg>
+    <figcaption><b id="dial-say">Heading for 81% at reset</b><span id="dial-do">Room for a big task</span></figcaption>
+  </figure>
+</section>
+
+<section class="shows" id="shows" aria-labelledby="shows-title">
+  <div class="wrap">
+    <h2 id="shows-title">What it shows</h2>
+    <div class="grid">
+      <article class="ai"><h3>Sessions that need you</h3><p>A question, a permission request, a finished task or a website that went down. They wait in one list until you deal with them.</p>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="needs-dark.webp"><img loading="lazy" src="needs-light.webp" width="1200" height="477" alt="Needs you list: a website is down, one session wants to run a command, another is finished"></picture></article>
+      <article class="ai"><h3>Where your tokens go</h3><p>Input and output by day, model and project. Point at a number to see what it means.</p>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="tokens-dark.webp"><img loading="lazy" src="tokens-light.webp" width="1200" height="537" alt="Tokens today: 365 thousand output tokens and a chart of the last 14 days"></picture></article>
+      <article><h3>Your websites</h3><p>Whether each one is up, how fast it answers, and a picture of it.</p>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="sites-dark.webp"><img loading="lazy" src="sites-light.webp" width="1200" height="640" alt="Four websites with response times and uptime. One has been down for 36 minutes"></picture></article>
+      <article><h3>Your markets</h3><p>Stocks, currencies and crypto you follow, with a message when a price reaches the level you choose.</p>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="stocks-dark.webp"><img loading="lazy" src="stocks-light.webp" width="1200" height="683" alt="Four stocks with prices and 7-day charts"></picture></article>
+      <article class="day"><div><h3>Your day</h3><p>The next meeting with its join button, the coming two weeks, the weather and the air outside. It works with Google, Outlook and iCloud calendars.</p>
+        <p>You can also get alerts in Telegram, so you know when a session is waiting while you are away from the desk.</p>
+        <p>Drag the sections into the order you like. A wide window shows two columns, a very wide one three.</p></div>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="calendar-dark.webp"><img loading="lazy" src="calendar-light.webp" width="1200" height="1170" alt="Calendar: a design review in 47 minutes, then events on the next days"></picture></article>
+    </div>
+    <p class="small">Pictures show sample data. Only the AI sessions are there from the start. Everything else is optional.</p>
+  </div>
+</section>
+
+<section class="privacy" id="privacy" aria-labelledby="privacy-title">
+  <div class="wrap">
+    <h2 id="privacy-title">Your data stays on your Mac</h2>
+    <p class="lead">There is no account and no Dialhouse server.</p>
+    <div class="three">
+      <div><h3>It notes</h3><p>Project names, session states, limits and token counts. They are kept in a folder in your Library.</p></div>
+      <div><h3>It never keeps</h3><p>Your prompts, the replies, your code or the commands that were run.</p></div>
+      <div><h3>It goes online for</h3><p>What you add, such as weather, website checks, prices, calendar links and Telegram. Once a day it asks GitHub for a new version, and you can turn that off.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="install" aria-labelledby="install-title">
+  <h2 id="install-title">Install it in three steps</h2>
+  <ol class="three steps">
+    <li><h3>Download</h3><p><a href="https://github.com/hailq/dialhouse/releases/download/v0.3.0/Dialhouse-0.3.0-arm64.dmg">Apple silicon</a> for a chip named Apple M1 or newer, <a href="https://github.com/hailq/dialhouse/releases/download/v0.3.0/Dialhouse-0.3.0-x64.dmg">Intel</a> for an Intel processor.</p></li>
+    <li><h3>Drag</h3><p>Open the file and drag Dialhouse to Applications. The app is signed and notarized by Apple.</p></li>
+    <li><h3>Connect</h3><p>Open Dialhouse. If you use Claude Code, click Connect under “Get started”. Codex sessions appear by themselves.</p></li>
+  </ol>
+</section>
+
+<section class="wrap" id="questions" aria-labelledby="questions-title">
+  <h2 id="questions-title">Questions</h2>
+  <div class="faq">
+    <details open><summary>What does connecting Claude Code change?</summary><p>It adds hooks and a status line to Claude Code’s settings. The settings file is backed up first, and your own hooks and status line keep working. You can disconnect at any time from the Dialhouse menu.</p></details>
+    <details><summary>Do alerts work when my Mac is asleep?</summary><p>No. Alerts and website checks run while your Mac is awake and Dialhouse is open. Closing the window keeps it running. To start it with your Mac, turn on “Open at Login” in the Dialhouse menu.</p></details>
+    <details><summary>How do updates work?</summary><p>New versions are downloaded quietly and installed when you quit, or when you click “Restart to update”. Only updates signed by the developer are accepted. If you still have version 0.1.0, download the new version once yourself.</p></details>
+    <details><summary>How do I remove it?</summary><p>In the Dialhouse menu, choose Claude Code… &gt; Disconnect, then quit. Delete the app and the folder <code>~/Library/Application Support/Dialhouse</code>.</p></details>
+    <details><summary>Something is wrong. Where do I report it?</summary><p><a href="https://github.com/hailq/dialhouse/issues/new">Report it on GitHub</a> with your Mac model and macOS version. Reports are public, so please hide private details in screenshots.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="logo.svg" width="44" height="44" alt="">Dialhouse</a>
+    <nav aria-label="More"><a href="https://github.com/hailq/dialhouse/releases">What changed</a><a href="https://github.com/hailq/dialhouse">GitHub</a><a href="https://github.com/hailq/dialhouse/issues/new">Report a problem</a></nav>
+    <p class="small">Dialhouse is an independent project. It is not made or endorsed by Anthropic, OpenAI or Apple.</p>
+  </div>
+</footer>
+<script src="dial.js"></script>
+</body>
+</html>
