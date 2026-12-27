@@ -38,8 +38,8 @@ nav { display: flex; flex-wrap: wrap; gap: 4px 26px; } nav a { color: var(--crea
 .button b { font-size: 18px; } .button span { font-size: 14px; } .button:hover { background: #ffa04a; }
 .plain { background: none; color: var(--cream); box-shadow: inset 0 0 0 2px #f8f1e08c; } .plain:hover { background: #f8f1e01f; }
 .house { align-self: end; padding-top: 12px; }
-.roof { display: block; width: 100%; margin-bottom: -2px; }
-.front { margin-inline: 3.6%; padding: 0 2.4%; background: var(--cream); aspect-ratio: 10 / 6.2; overflow: hidden; }
+.roof { position: relative; z-index: 1; display: block; width: 100%; margin-bottom: -6%; }
+.front { position: relative; margin-inline: 3.6%; padding: 6% 2.4% 0; background: var(--cream); aspect-ratio: 10 / 6.2; overflow: hidden; }
 .front img { border-radius: 14px 14px 0 0; }
 
 .dial { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
@@ -79,6 +79,6 @@ footer { background: var(--deep); color: var(--cream); padding-block: 36px; } fo
 @media (max-width: 760px) {
   .dial, .grid, .day, .three { grid-template-columns: minmax(0, 1fr); }
   header { flex-wrap: wrap; gap: 0 20px; padding-block: 12px; } nav { gap: 0 20px; } header nav a { font-size: 15px; }
-  .front { aspect-ratio: 10 / 8; } .front img { width: 165%; max-width: none; }
+  .front { aspect-ratio: auto; padding-inline: 3.4%; } .front img { width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
