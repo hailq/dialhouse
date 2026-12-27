@@ -2,6 +2,8 @@
 
 # Dialhouse
 
+**Website: [dialhouse.hailq.space](https://dialhouse.hailq.space)**
+
 A Mac dashboard for people who work with AI coding tools. One window shows:
 
 - **Claude Code and Codex:** which sessions are working, which need you, how much of your limits is left and how many tokens you have used
