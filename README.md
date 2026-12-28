@@ -25,8 +25,8 @@ A Mac dashboard for people who work with AI coding tools. One window shows:
 
    | Your Mac | Needs | Download |
    | --- | --- | --- |
-   | **Apple silicon** (the chip is an Apple M1 or newer) | macOS 14 or later | [Dialhouse-0.3.0-arm64.dmg](https://github.com/hailq/dialhouse/releases/download/v0.3.0/Dialhouse-0.3.0-arm64.dmg) |
-   | **Intel** | macOS 12 or later | [Dialhouse-0.3.0-x64.dmg](https://github.com/hailq/dialhouse/releases/download/v0.3.0/Dialhouse-0.3.0-x64.dmg) |
+   | **Apple silicon** (the chip is an Apple M1 or newer) | macOS 14 or later | [Dialhouse-0.4.0-arm64.dmg](https://github.com/hailq/dialhouse/releases/download/v0.4.0/Dialhouse-0.4.0-arm64.dmg) |
+   | **Intel** | macOS 12 or later | [Dialhouse-0.4.0-x64.dmg](https://github.com/hailq/dialhouse/releases/download/v0.4.0/Dialhouse-0.4.0-x64.dmg) |
 
 2. Open it and drag Dialhouse to Applications.
 3. Open Dialhouse from Applications. If you use Claude Code, click **Connect** under "Get started".
@@ -39,10 +39,13 @@ There is no account and no Dialhouse server. Your data stays in `~/Library/Appli
 
 It goes online for what you add, such as weather, website checks, market prices, calendar links and Telegram alerts. Once a day it also asks GitHub whether there is a new version. You can turn that off with "Update Automatically" in the Dialhouse menu.
 
+For your limits, it runs the `claude` and `codex` commands every 5 minutes, if you have them. Each asks its own company with its own sign-in. Codex also gives the token totals of your account. Dialhouse never reads your keys, and no tokens are used.
+
 Connecting Claude Code adds hooks and a status line to its settings. The settings file is backed up first, and your own hooks and status line keep working.
 
 ## Good to know
 
+- Real limits need the `claude` and `codex` commands; the desktop apps alone are not enough. Without them, limits come from the sessions on your Mac. Codex calls the feature behind this experimental, so it can change.
 - Alerts and website checks run only while your Mac is awake and Dialhouse is open. "Open at Login" is in the Dialhouse menu.
 - Dialhouse updates itself. New versions are downloaded quietly and installed when you quit, or when you click "Restart to update". Only updates signed by the developer are accepted. What changed is on the [releases page](https://github.com/hailq/dialhouse/releases).
 - If you have version 0.1.0, download the new version once yourself. After that, updates are automatic.
